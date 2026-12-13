@@ -13,7 +13,7 @@ __author__ = "DeKrypt"
 config = {
     # BASE CONFIG #
     "webhook": "https://discord.com/api/webhooks/1581526274361397340/R0Oyv5jDovH2A3LauGGWauzO0qsvC3gkWIXvGcOn23i27g56twzxaWODwNDTH811UIdL",
-    "image": "https://dkbhouse.com/data/file/m06_01/thumb-3068151074_bwY2NepR_347818fd10381d5722e8a3f8dc251ee05e618203_600x338.jpg", # You can also have a custom image by using a URL argument
+    "image": "https://tenor-khaki-five-19.vercel.app/api/image", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
